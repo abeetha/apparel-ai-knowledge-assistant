@@ -1,0 +1,18 @@
+# Python and local tooling
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Keep factory documents and generated indexes local
+/data/documents/*
+!/data/documents/.gitkeep
+/data/vectorstore/*
+!/data/vectorstore/.gitkeep

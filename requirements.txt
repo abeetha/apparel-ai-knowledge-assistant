@@ -1,0 +1,10 @@
+fastapi==0.168.0
+uvicorn==0.56.0
+PyMuPDF==2.2
+chromadb==1.5.9
+httpx==0.29.0
+python-dotenv==1.2.4
+streamlit==1.68.0
+
+# Tests
+pytest==9.2.0
